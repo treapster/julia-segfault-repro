@@ -1,0 +1,10 @@
+name = "dummy"
+uuid = "2581d4c2-ee38-4212-b2bb-7c01f71f2488"
+version = "0.1.0"
+authors = ["Denis Revunov <rnovds@gmail.com>"]
+
+[deps]
+PackageCompiler = "9b87118b-4619-50d2-8e1e-99f35a4d4d9d"
+
+[compat]
+PackageCompiler = "2.2.5"
